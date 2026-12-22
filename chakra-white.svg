@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-96 -96 192 192" width="192" height="192" role="img" aria-labelledby="chakra-title">
+  <title id="chakra-title">Chakra HQ</title>
+  <defs>
+    <path id="chakra-petal" d="M 0,-92 C 4.8,-80.4 19.8,-79.3 24.1,-64.5 C 8.1,-57.7 -6.6,-41.1 -14.2,-21.78 A 26,26 0 0 0 -20.84,-15.55 C -27.7,-41.5 -30,-65.5 -13,-77.6 C -6.8,-82 -2.6,-85.7 0,-92 Z"/>
+  </defs>
+  <g fill="#ffffff">
+    <circle r="7.25"/>
+    <use xlink:href="#chakra-petal"/>
+    <use xlink:href="#chakra-petal" transform="rotate(45)"/>
+    <use xlink:href="#chakra-petal" transform="rotate(90)"/>
+    <use xlink:href="#chakra-petal" transform="rotate(135)"/>
+    <use xlink:href="#chakra-petal" transform="rotate(180)"/>
+    <use xlink:href="#chakra-petal" transform="rotate(225)"/>
+    <use xlink:href="#chakra-petal" transform="rotate(270)"/>
+    <use xlink:href="#chakra-petal" transform="rotate(315)"/>
+  </g>
+</svg>
